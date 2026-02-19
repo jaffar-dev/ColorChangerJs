@@ -12,7 +12,7 @@ https://colorchangerjjs.netlify.app/
 This is a beginner-friendly project built using **HTML**, **CSS**, and **JavaScript**.  
 When a user clicks the button, the page’s background color changes to a random HEX color. It also displays the current HEX code on the screen.
 
-This project demonstrates basic DOM manipulation in JavaScript and interactive UI updates. :contentReference[oaicite:0]{index=0}
+This project demonstrates basic DOM manipulation in JavaScript and interactive UI updates.
 
 ---
 
